@@ -371,11 +371,11 @@ const PROJECTS = [
     links: [
       {
         label: "Ver Fashion Film",
-        href: "https://www.youtube.com", // Sustituye por tu enlace cuando lo tengas
+        href: "https://youtu.be/eDORJ_hd-50", 
       },
       {
         label: "Vídeo del Proceso",
-        href: "https://www.youtube.com", // Sustituye por tu enlace cuando lo tengas
+        href: "https://youtu.be/I1Qn2RQ3VDs", 
       },
     ],
     category: "art",
