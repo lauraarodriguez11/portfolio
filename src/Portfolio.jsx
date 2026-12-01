@@ -353,9 +353,24 @@ const PROJECTS = [
     year: 2026,
     tags: ["GreenWalk Awards", "Moda Sostenible", "Upcycling", "Biomateriales", "Fashion Film", "Dirección Creativa"],
     blurb:
-      "Candidatura presentada a la 5ª Edición de los GreenWalk Awards (Yute Culture). Proyecto integral que aúna patronaje zero-waste, deconstrucción textil de sacos de arpillera con gráficas en esténcil y desarrollo de tocado moldeado en biomaterial biodegradable. Modelo: Alba Molina. Fotografía: @greenwalkawards, @laurachico__ y @sastre.photo.",
+      "Candidatura presentada a la 5ª Edición de los GreenWalk Awards (Yute Culture). Proyecto integral que aúna patronaje zero-waste, deconstrucción textil de sacos de arpillera con gráficas en esténcil y desarrollo de tocado moldeado en biomaterial biodegradable. Modelo: Alba Molina. Fotografía: @ura_wenyers, @greenwalkawards, @laurachico__ y @sastre.photo.",
     image: `${import.meta.env.BASE_URL}greenwalk_cover.png`,
     galleries: [
+      {
+        title: "Lookbook Oficial · Fotografía por Ura Wenyers (@ura_wenyers)",
+        images: [
+          `${import.meta.env.BASE_URL}greenwalk_lb_1.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_2.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_3.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_4.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_5.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_6.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_7.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_8.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_9.jpg`,
+          `${import.meta.env.BASE_URL}greenwalk_lb_10.jpg`,
+        ],
+      },
       {
         title: "Fotografía · @greenwalkawards",
         images: [
@@ -393,11 +408,11 @@ const PROJECTS = [
     links: [
       {
         label: "Ver Fashion Film",
-        href: "https://www.youtube.com",
+        href: "https://youtu.be/eDORJ_hd-50",
       },
       {
         label: "Vídeo del Proceso",
-        href: "https://www.youtube.com",
+        href: "https://youtu.be/I1Qn2RQ3VDs",
       },
     ],
     category: "art",
