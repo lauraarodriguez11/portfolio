@@ -354,7 +354,7 @@ const PROJECTS = [
     tags: ["GreenWalk Awards", "Moda Sostenible", "Upcycling", "Biomateriales", "Fashion Film", "Dirección Creativa"],
     blurb:
       "Candidatura presentada a la 5ª Edición de los GreenWalk Awards. Proyecto integral que aúna patronaje zero-waste, deconstrucción textil de sacos de arpillera con gráficas en esténcil y desarrollo de tocado moldeado en biomaterial biodegradable. Modelo desfile: Aída Corraliza. Modelo lookbook: Alba Molina. Fotografía: @ura_wenyers, @greenwalkawards, @laurachico__ y @sastre.photo.",
-    image: `${import.meta.env.BASE_URL}greenwalk_cover.png`,
+    image: `${import.meta.env.BASE_URL}Greenwalk-100.jpeg`,
     galleries: [
       {
         title: "Fotografía · @greenwalkawards",
