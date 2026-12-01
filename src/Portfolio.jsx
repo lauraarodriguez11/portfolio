@@ -359,9 +359,9 @@ const PROJECTS = [
       {
         title: "Fotografía · @greenwalkawards",
         images: [
-          `${import.meta.env.BASE_URL}Greenwalk-100.jpeg`,
           `${import.meta.env.BASE_URL}GreenWalk-36.jpeg`,
           `${import.meta.env.BASE_URL}GreenWalk-71.jpeg`,
+          `${import.meta.env.BASE_URL}Greenwalk-100.jpeg`,
           `${import.meta.env.BASE_URL}GreenWalk-102.jpeg`,
           `${import.meta.env.BASE_URL}GreenWalk-104.jpeg`,
           `${import.meta.env.BASE_URL}GreenWalk-109.jpeg`,
