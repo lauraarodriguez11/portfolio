@@ -71,7 +71,7 @@ const CATEGORIES_ART = [
   { name: "Todas", tags: [] },
   {
     name: "Diseño de Moda & Colección",
-    tags: ["Diseño de Moda", "Moda", "Colección", "Yute Culture", "MANÉMANÉ", "Pasarela", "GreenWalk Awards", "Utopía"],
+    tags: ["Diseño de Moda", "Moda", "Colección", "Yute Culture", "MANÉMANÉ", "Pasarela", "k Awards", "Utopía"],
   },
   {
     name: "Patronaje & Confección",
@@ -346,36 +346,58 @@ const PROJECTS = [
     links: [],
     category: "tech",
   },
-  {
+{
     id: "greenwalk-awards",
     title: "GreenWalk Awards V Edición",
     role: "Convocatoria de Moda Sostenible · Candidatura Oficial",
     year: 2026,
-    tags: ["Moda Sostenible", "Biomateriales", "Fashion Film", "Dirección Creativa", "Illustrator", "Premiere", "InDesign", "Photoshop", "Diseño de Moda"],
+    tags: ["GreenWalk Awards", "Moda Sostenible", "Upcycling", "Biomateriales", "Fashion Film", "Dirección Creativa"],
     blurb:
-      "Candidatura presentada a la 5ª Edición de los GreenWalk Awards. Proyecto integral que aúna patronaje zero-waste, deconstrucción textil de sacos de arpillera y desarrollo de biomateriales moldeados. Incluye la memoria técnica completa en PDF, el lookbook editorial oficial, fashion film y documentación audiovisual del proceso en taller.",
+      "Candidatura presentada a la 5ª Edición de los GreenWalk Awards (Yute Culture). Proyecto integral que aúna patronaje zero-waste, deconstrucción textil de sacos de arpillera con gráficas en esténcil y desarrollo de tocado moldeado en biomaterial biodegradable. Modelo: Alba Molina. Fotografía: @greenwalkawards, @laurachico__ y @sastre.photo.",
     image: `${import.meta.env.BASE_URL}greenwalk_cover.png`,
-    gallery: [
-      `${import.meta.env.BASE_URL}greenwalk_lb_1.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_2.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_3.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_4.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_5.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_6.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_7.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_8.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_9.jpg`,
-      `${import.meta.env.BASE_URL}greenwalk_lb_10.jpg`,
+    galleries: [
+      {
+        title: "Fotografía · @greenwalkawards",
+        images: [
+          `${import.meta.env.BASE_URL}Greenwalk-100.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-36.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-71.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-102.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-104.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-109.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-163.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-328.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-444.jpeg`,
+          `${import.meta.env.BASE_URL}GreenWalk-445.jpeg`,
+        ],
+      },
+      {
+        title: "Fotografía · @laurachico__",
+        images: [
+          `${import.meta.env.BASE_URL}Greenwalk_LauraChico-19.jpeg`,
+          `${import.meta.env.BASE_URL}Greenwalk_LauraChico-29.jpeg`,
+          `${import.meta.env.BASE_URL}Greenwalk_LauraChico-30.jpeg`,
+          `${import.meta.env.BASE_URL}Greenwalk_LauraChico-102.jpeg`,
+        ],
+      },
+      {
+        title: "Fotografía · @sastre.photo",
+        images: [
+          `${import.meta.env.BASE_URL}Greenwalk_Sastre-01.JPG`,
+          `${import.meta.env.BASE_URL}Greenwalk_Sastre-02.JPG`,
+          `${import.meta.env.BASE_URL}Greenwalk_Sastre-03.JPG`,
+        ],
+      },
     ],
     pdf: `${import.meta.env.BASE_URL}entrega_final_greenwalk_compressed.pdf`,
     links: [
       {
         label: "Ver Fashion Film",
-        href: "https://youtu.be/eDORJ_hd-50", 
+        href: "https://www.youtube.com",
       },
       {
         label: "Vídeo del Proceso",
-        href: "https://youtu.be/I1Qn2RQ3VDs", 
+        href: "https://www.youtube.com",
       },
     ],
     category: "art",
